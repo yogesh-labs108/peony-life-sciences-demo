@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+node_modules/
+.python-version
+__pycache__/
+*.pyc
+demo/raw/
+demo/frames/

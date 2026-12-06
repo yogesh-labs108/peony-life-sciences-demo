@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peony Life Sciences </title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Meta tags for SEO -->
+  <meta name="description"
+    content="Peony Life Sciences - Delivering premium healthcare solutions with a legacy of 35+ years. Trusted by thousands for quality and reliability." />
+  <meta name="theme-color" content="#1C6E1C" />
+
+  <style>
+    /* Global Font Settings */
+    body {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    /* Smooth Scrolling */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 4px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+
+    /* Glassmorphism Utility */
+    .glass-effect {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    /* Animation Utilities */
+    @keyframes float-animation {
+      0% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-10px);
+      }
+
+      100% {
+        transform: translateY(0px);
+      }
+    }
+
+    .animate-float-custom {
+      animation: float-animation 6s ease-in-out infinite;
+    }
+  </style>
+  <script type="module" crossorigin src="/assets/index-BcIC6Ulx.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-BuUkIzd1.css">
+</head>
+
+<body
+  class="bg-slate-50 text-slate-900 transition-colors duration-300 antialiased selection:bg-primary/20 selection:text-primary">
+  <div id="root"></div>
+</body>
+
+</html>

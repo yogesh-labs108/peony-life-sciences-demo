@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en" class="is-loading">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Peony Life Sciences — The Science of Better Living</title>
+  <meta name="description" content="For over three decades, Peony has delivered trusted medicines and wellness solutions to over 1,000+ pharmacies across India. Strength through science." />
+  <meta name="theme-color" content="#050f0b" />
+  <link rel="icon" href="assets/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/peofenac-lg.png" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body data-scene="hero">
+  <canvas class="webgl" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="preloader__word"><span>P</span><span>e</span><span>o</span><span>n</span><span>y</span></div>
+      <div class="preloader__bar"><i></i></div>
+      <div class="preloader__meta"><span>Life Sciences</span><span data-count-load>000</span></div>
+    </div>
+  </div>
+
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor__ring"><span class="cursor__label">View</span></div>
+    <div class="cursor__dot"></div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="index.html" aria-label="Peony Life Sciences — home">
+        <img src="assets/logo-white-sm.png" alt="Peony Life Sciences" width="600" height="281" />
+      </a>
+      <ul class="nav__links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#partners">Partners</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav__cta">
+        <div class="magnetic"><a class="btn btn--ghost" href="#contact">Talk to us</a></div>
+        <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <div class="menu" aria-label="Mobile menu">
+    <ul class="menu__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="#partners">Partners</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="menu__foot">
+      <a href="tel:+919980934770">+91 99809 34770</a>
+      <a href="mailto:marketing@peonylifesciences.com">marketing@peonylifesciences.com</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" data-scene="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow" data-intro>Faster. Safer. Smarter.</p>
+          <div class="hero__brand" data-text="Peony.">Peony.</div>
+          <h1 class="hero__title" data-split>The science of <em>better living.</em></h1>
+          <p class="hero__text" data-intro>
+            For over three decades, Peony has delivered trusted medicines and wellness solutions to over
+            <strong>1,000+ pharmacies</strong> across India. Strength through science.
+          </p>
+          <div class="hero__actions" data-intro>
+            <div class="magnetic"><a class="btn btn--rose" href="products.html">Order Peofenac <span class="arrow">→</span></a></div>
+            <div class="magnetic"><a class="btn btn--ghost" href="about.html">Our story</a></div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__chips">
+            <div class="chip-card">
+              <strong>Since 1989</strong>
+              <span>Trusted across Tamil Nadu &amp; India</span>
+            </div>
+            <div class="chip-card">
+              <strong>WHO-GMP</strong>
+              <span>Certified manufacturing facilities</span>
+            </div>
+          </div>
+          <div class="hero__can" data-tilt-zone data-cursor="Explore">
+            <div class="halo" aria-hidden="true"></div>
+            <div class="tilt">
+              <img class="float" src="assets/peofenac-lg.png" alt="Peofenac Pain Relief Spray" width="814" height="1400" />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-cue" aria-hidden="true"><span>Scroll</span><i></i></div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span class="marquee__item">Faster</span><span class="marquee__star">✦</span>
+          <span class="marquee__item outline">Safer</span><span class="marquee__star">✦</span>
+          <span class="marquee__item">Smarter</span><span class="marquee__star">✦</span>
+          <span class="marquee__item outline">Since 1989</span><span class="marquee__star">✦</span>
+          <span class="marquee__item">WHO-GMP</span><span class="marquee__star">✦</span>
+          <span class="marquee__item outline">1,000+ Pharmacies</span><span class="marquee__star">✦</span>
+        </div>
+        <div class="marquee__group">
+          <span class="marquee__item">Faster</span><span class="marquee__star">✦</span>
+          <span class="marquee__item outline">Safer</span><span class="marquee__star">✦</span>
+          <span class="marquee__item">Smarter</span><span class="marquee__star">✦</span>
+          <span class="marquee__item outline">Since 1989</span><span class="marquee__star">✦</span>
+          <span class="marquee__item">WHO-GMP</span><span class="marquee__star">✦</span>
+          <span class="marquee__item outline">1,000+ Pharmacies</span><span class="marquee__star">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- STATS -->
+    <section class="section stats" data-scene="hero" aria-label="Peony in numbers">
+      <div class="container">
+        <div class="stats__grid">
+          <div class="stat" data-reveal>
+            <span class="stat__num" data-count="35" data-suffix="+">35+</span>
+            <span class="stat__label">Years of excellence</span>
+          </div>
+          <div class="stat" data-reveal data-delay="0.08">
+            <span class="stat__num" data-count="1000" data-suffix="+">1,000+</span>
+            <span class="stat__label">Pharmacy partners</span>
+          </div>
+          <div class="stat" data-reveal data-delay="0.16">
+            <span class="stat__num" data-count="20" data-suffix="+">20+</span>
+            <span class="stat__label">Districts in Tamil Nadu</span>
+          </div>
+          <div class="stat" data-reveal data-delay="0.24">
+            <span class="stat__num">Pan-India</span>
+            <span class="stat__label">Delivery coverage</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCIENCE -->
+    <section class="section science" id="why" data-scene="science">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-reveal>Why Peony?</p>
+          <h2 class="h-display h-lg" data-split>Built on trust. <em>Powered by science.</em></h2>
+          <p class="lead" data-reveal>A 35-year legacy of healthcare excellence, delivering premium medicines and wellness innovations that define modern life sciences.</p>
+        </div>
+
+        <div class="science__grid">
+          <article class="card" data-reveal>
+            <span class="card__index">01 — Formulation</span>
+            <h3 class="h-display h-md">Science-backed formulations</h3>
+            <p>All products are created with clinically validated ingredients and manufactured by certified, compliant facilities to ensure purity and potency.</p>
+            <ul class="ticks">
+              <li>WHO-GMP certified facilities</li>
+              <li>Clinically validated ingredients</li>
+              <li>Strict quality control standards</li>
+            </ul>
+          </article>
+          <article class="card" data-reveal data-delay="0.1">
+            <span class="card__index">02 — Distribution</span>
+            <h3 class="h-display h-md">Strongest distribution network</h3>
+            <p>Present across 20+ districts in Tamil Nadu, with a robust network of 1,000+ retail and wholesale pharmacy partners across India.</p>
+            <ul class="ticks">
+              <li>1,000+ pharmacy partners</li>
+              <li>20+ districts in Tamil Nadu</li>
+              <li>Pan-India delivery coverage</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="philosophy">
+          <article class="card card--rose" data-reveal>
+            <span class="card__index">03 — Philosophy</span>
+            <h3 class="h-display h-md">Recovery is critical to health, not an afterthought.</h3>
+            <p>Founded on decades of pharmaceutical experience. Specializing in modern care — addressing muscle pain, joint discomfort, sports injuries, and daily physical strain, responsibly and effectively.</p>
+          </article>
+          <article class="card" data-reveal data-delay="0.1">
+            <span class="card__index">04 — Focus areas</span>
+            <h3 class="h-display h-md">Specializing in modern care</h3>
+            <div class="areas">
+              <span class="pill">Muscle pain</span>
+              <span class="pill">Joint discomfort</span>
+              <span class="pill">Sports injuries</span>
+              <span class="pill">Daily physical strain</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCT STAGE -->
+    <section class="pd" id="peofenac" data-scene="product">
+      <div class="pd__giant" aria-hidden="true">Peofenac · Peofenac</div>
+      <div class="container pd__grid">
+        <div class="pd__copy">
+          <p class="eyebrow">Featured product</p>
+          <h2 class="h-display h-xl">Move with <span>Peofenac</span></h2>
+          <p class="lead">Made for athletes, workers, elders, and everyday champions who push through pain and never stop. Engineered for maximum recovery.</p>
+          <div class="pd__claims">
+            <span class="pill">2x Stronger</span>
+            <span class="pill">Rapid cooling effect</span>
+            <span class="pill">Instant pain relief</span>
+          </div>
+          <div class="magnetic"><a class="btn btn--light" href="products.html">Shop Peofenac <span class="arrow">→</span></a></div>
+        </div>
+
+        <div class="pd__can" data-tilt-zone data-cursor="Peofenac">
+          <div class="pd__glow" aria-hidden="true"></div>
+          <div class="pd__ring" aria-hidden="true"></div>
+          <div class="tilt">
+            <img src="assets/peofenac-lg.png" alt="Peofenac Pain Relief Spray can" width="814" height="1400" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="pd__callouts">
+          <div class="callout" data-n="01"><strong>Fast action</strong><span>Quick relief when you need it most</span></div>
+          <div class="callout" data-n="02"><strong>Safe formula</strong><span>Clinically tested and approved</span></div>
+          <div class="callout" data-n="03"><strong>Targeted relief</strong><span>Deep penetration to the pain source</span></div>
+          <div class="callout" data-n="04"><strong>Active life</strong><span>Get back to what you love</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NETWORK -->
+    <section class="section network" id="network" data-scene="network">
+      <div class="container network__grid">
+        <div class="network__globe-space" aria-hidden="true"></div>
+        <div>
+          <p class="eyebrow" data-reveal>Distribution backbone</p>
+          <h2 class="h-display h-lg" data-split>A network that keeps <em>India moving.</em></h2>
+          <p class="lead" data-reveal>Solai Pharma Agencies, the primary distribution partner for Peony Lifesciences, ensures structured, compliant, and timely supply across South India and expanding markets nationwide.</p>
+
+          <div class="network__stats">
+            <div class="mini-stat" data-reveal><strong data-count="1000" data-suffix="+">1,000+</strong><span>Retail &amp; distributor pharmacies</span></div>
+            <div class="mini-stat" data-reveal data-delay="0.08"><strong data-count="20" data-suffix="+">20+</strong><span>Districts covered</span></div>
+            <div class="mini-stat" data-reveal data-delay="0.16"><strong data-count="5">5</strong><span>States in expansion</span></div>
+          </div>
+
+          <p class="network__label" data-reveal>Our role in the supply chain</p>
+          <ul class="chain" data-reveal>
+            <li>Retail pharmacies <span>01</span></li>
+            <li>Distributor pharmacies <span>02</span></li>
+            <li>Wellness institutions <span>03</span></li>
+            <li>Gyms &amp; sports academies <span>04</span></li>
+            <li>Healthcare professionals <span>05</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARTNERS (horizontal) -->
+    <section class="partners" id="partners" data-scene="partners">
+      <div class="partners__pin">
+        <div class="partners__track">
+          <div class="partners__intro">
+            <p class="eyebrow">Become a Peony partner</p>
+            <h2 class="h-display h-lg">An ecosystem built for <em>growth.</em></h2>
+            <p class="lead">Peony provides new brands, pharmacies, institutions, and distributors access to an ecosystem built for growth, reliability, and health excellence.</p>
+          </div>
+          <article class="card benefit"><span class="benefit__num">01</span><div><h3 class="h-display h-md">A 35-year reputation</h3><p>Leverage a legacy of trust and quality established over three decades.</p></div></article>
+          <article class="card benefit"><span class="benefit__num">02</span><div><h3 class="h-display h-md">1,000+ ready retail touchpoints</h3><p>Instant access to a massive established network of pharmacy partners.</p></div></article>
+          <article class="card benefit"><span class="benefit__num">03</span><div><h3 class="h-display h-md">District-level coordination</h3><p>Seamless logistics and support tailored to specific regional needs.</p></div></article>
+          <article class="card benefit"><span class="benefit__num">04</span><div><h3 class="h-display h-md">Tech-enabled ordering &amp; credit</h3><p>Modern digital platforms for effortless inventory and financial management.</p></div></article>
+          <article class="card benefit"><span class="benefit__num">05</span><div><h3 class="h-display h-md">High-demand, repeat-sale SKUs</h3><p>Stock products that patients trust and come back for repeatedly.</p></div></article>
+          <article class="card benefit"><span class="benefit__num">06</span><div><h3 class="h-display h-md">Trusted healthcare network</h3><p>Join a community dedicated to the highest standards of life sciences.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOUNDER -->
+    <section class="section founder" id="founder" data-scene="founder">
+      <div class="container">
+        <div class="section-head section-head--center" style="margin-bottom:2.5rem;">
+          <p class="eyebrow" data-reveal>Meet the founder</p>
+        </div>
+        <blockquote class="founder__quote">“Healthcare should serve the ones who keep India moving.”</blockquote>
+
+        <div class="founder__card" data-reveal>
+          <div class="monogram" aria-hidden="true">SS</div>
+          <div>
+            <p class="founder__name">Solai Sivam</p>
+            <p class="founder__role">Founder · Chairman, TNCDA</p>
+            <p class="founder__bio">A respected healthcare leader with over 35 years of experience in India's pharmaceutical industry, known for building one of Tamil Nadu's most influential medical distribution networks. As the Founder of Peony Lifesciences, Solai Pharma, and related healthcare ventures, he oversees supply operations across 20+ districts and maintains trusted relationships with over 1,000+ retail and distributor pharmacies.</p>
+          </div>
+          <div class="founder__nums">
+            <div><strong>35+</strong><span>Years of trust</span></div>
+            <div><strong>1,000+</strong><span>Pharmacy partners</span></div>
+            <div><strong>20+</strong><span>Districts covered</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta" data-scene="founder">
+      <div class="container">
+        <p class="eyebrow" data-reveal style="justify-content:center;">Our vision</p>
+        <h2 class="h-display h-xl" data-split>Join a 35-year <em>healthcare network.</em></h2>
+        <p class="lead" data-reveal>With deep roots and modern ambitions. Let's grow together and bring advanced healthcare to every corner of the nation.</p>
+        <div class="cta__actions" data-reveal>
+          <div class="magnetic"><a class="btn btn--rose" href="#contact">Join as distributor <span class="arrow">→</span></a></div>
+          <div class="magnetic"><a class="btn btn--ghost" href="#partners">Partner benefits</a></div>
+        </div>
+        <div class="states" data-reveal>
+          <span class="pill">Tamil Nadu</span>
+          <span class="pill">Karnataka</span>
+          <span class="pill">Kerala</span>
+          <span class="pill">Telangana</span>
+          <span class="pill">Andhra Pradesh</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact" data-scene="contact">
+      <div class="container">
+        <div class="contact__grid">
+          <div class="card contact__info" data-reveal>
+            <div>
+              <p class="eyebrow">Contact us</p>
+              <h2 class="h-display h-lg">Let's talk.</h2>
+              <p class="lead">For product orders, distributor partnerships, and institutional supply.</p>
+            </div>
+            <div class="contact__rows">
+              <div class="contact__row">
+                <span>Our headquarters</span>
+                <p>20J NGGO Colony, RV Nagar,<br />Pattukkottai – 614601, Tamil Nadu</p>
+              </div>
+              <div class="contact__row">
+                <span>Phone support</span>
+                <a href="tel:+919980934770">+91 99809 34770</a><br />
+                <a href="tel:+917010966990">+91 70109 66990</a>
+                <small>Mon–Sat, 9am – 7pm</small>
+              </div>
+              <div class="contact__row">
+                <span>Email us</span>
+                <a href="mailto:marketing@peonylifesciences.com">marketing@peonylifesciences.com</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="card form" data-demo data-reveal data-delay="0.1" novalidate>
+            <h3 class="h-display h-md">Send an enquiry</h3>
+            <div class="form__row">
+              <div class="field">
+                <input id="f-name" name="name" placeholder=" " autocomplete="name" />
+                <label for="f-name">Full name</label>
+              </div>
+              <div class="field">
+                <input id="f-phone" name="phone" placeholder=" " inputmode="tel" autocomplete="tel" />
+                <label for="f-phone">Phone</label>
+              </div>
+            </div>
+            <div class="field">
+              <input id="f-email" name="email" type="email" placeholder=" " autocomplete="email" />
+              <label for="f-email">Email</label>
+            </div>
+            <div class="field field--select">
+              <select id="f-type" name="type">
+                <option>Order Peofenac</option>
+                <option>Join as distributor</option>
+                <option>Pharmacy partnership</option>
+                <option>Institutional supply</option>
+                <option>Other</option>
+              </select>
+              <label for="f-type">I'm interested in</label>
+            </div>
+            <div class="field">
+              <textarea id="f-msg" name="message" placeholder=" "></textarea>
+              <label for="f-msg">Message</label>
+            </div>
+            <div class="form__foot">
+              <p class="form__note">By submitting, you agree to our privacy policy and terms of service.</p>
+              <div class="magnetic"><button class="btn btn--rose" type="submit">Send enquiry <span class="arrow">→</span></button></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img src="assets/logo-white-sm.png" alt="Peony Life Sciences" width="600" height="281" loading="lazy" />
+          <p>Pioneering the future of healthcare through molecular innovation and sustainable practices. We blend nature's wisdom with scientific precision.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <a href="about.html">About us</a>
+          <a href="products.html">Products</a>
+          <a href="#partners">Partners</a>
+          <a href="#contact">Contact us</a>
+        </div>
+        <div class="footer__col">
+          <h4>Legal</h4>
+          <a href="#">Privacy policy</a>
+          <a href="#">Terms &amp; conditions</a>
+          <a href="#">Refund policy</a>
+          <a href="#">Shipping policy</a>
+        </div>
+        <div class="footer__col">
+          <h4>Reach us</h4>
+          <a href="tel:+919980934770">+91 99809 34770</a>
+          <a href="tel:+917010966990">+91 70109 66990</a>
+          <a href="mailto:marketing@peonylifesciences.com">Email</a>
+          <p>Pattukkottai, Tamil Nadu</p>
+        </div>
+      </div>
+      <div class="footer__giant" aria-hidden="true">Peony</div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> Peony Life Sciences. All rights reserved.</span>
+        <span>GSTIN 33ACJPL7711N1ZB</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="demo-tag" aria-hidden="true">Demo redesign</div>
+
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="vendor/lenis.min.js"></script>
+  <script>setTimeout(function(){var p=document.querySelector(".preloader");if(p){p.remove();document.documentElement.classList.remove("is-loading");}},8000);</script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
